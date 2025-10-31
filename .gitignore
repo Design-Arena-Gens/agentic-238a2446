@@ -914,4 +914,7 @@ config/database.yml
 *.tar
 *.zip
 
+# Convex
+.convex/
+
 # ===== END =====
